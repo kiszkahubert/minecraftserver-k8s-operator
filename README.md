@@ -9,7 +9,7 @@ Kubernetes operator to create minecraft server on cluster using single YAML file
 ## Installation
 
 ```bash
-kubectl apply -f https://raw.githubusercontent.com/kiszkahubert/minecraft-operator/main/install.yaml
+kubectl apply -f https://raw.githubusercontent.com/kiszkahubert/minecraftserver-k8s-operator/master/install.yaml
 ```
 
 ## Usage
