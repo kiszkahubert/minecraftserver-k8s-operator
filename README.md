@@ -55,5 +55,5 @@ Deleting a `MinecraftServer` resource will trigger a graceful `save-all` via RCO
 
 ```bash
 kubectl delete minecraftserver my-server
-kubectl delete -f https://raw.githubusercontent.com/kiszkahubert/minecraft-operator/main/install.yaml
+kubectl delete -f https://raw.githubusercontent.com/kiszkahubert/minecraftserver-k8s-operator/master/install.yaml
 ```
